@@ -1066,8 +1066,8 @@ For issues or questions:
 
 ---
 
-**Author:** Rathod Shanker  
-**Email:** shankerr7780@gmail.com
+**Author:** sachin jha  
+**Email:** sachinmca25923@gmail.com
 
 Made with ❤️ for cloud engineers & DevOps enthusiasts.
 # Grocery-price-tracker
